@@ -1,6 +1,6 @@
 # Heitor do Nascimento Diniz
 
-Desenvolvedor júnior com foco em inteligência artificial aplicada, em Campina Grande, PB. Faço aplicações web e desktop com TypeScript, JavaScript, React e Cloudflare Workers. Estou no segundo período de Ciência da Computação na Estácio.
+Desenvolvedor júnior com foco em inteligência artificial aplicada, em Campina Grande, PB. Faço aplicações web e desktop com TypeScript, JavaScript, React e Cloudflare Workers. Curso Ciência da Computação na Estácio e começo o segundo período em janeiro de 2027.
 
 ## Como trabalho com IA
 
@@ -19,7 +19,7 @@ Desenvolvedor júnior com foco em inteligência artificial aplicada, em Campina 
 | [**Crivo**](https://github.com/heitorndiniz/crivo) | Protótipo que confere crédito de IBS/CBS por fornecedor. 70 testes automatizados | Next.js, TypeScript, Vitest |
 | [**KEEPALIVE**](https://github.com/heitorndiniz/KEEPALIVE) | Site em que todos os visitantes conectados atuam juntos em tempo real | React, TypeScript, WebSocket, Durable Objects |
 | [**KNOCK**](https://github.com/heitorndiniz/KNOCK) | Contador global de cliques com limite por lote e por IP | React, TypeScript, Workers KV, Vitest |
-| **Ovomania BR** (código privado) | Jogo de Roblox feito em equipe, com coleção, trocas e ranking global | Luau |
+| **Ovomania BR** (código privado) | Jogo de Roblox com coleção, trocas, eventos e ranking global | Luau |
 
 ## Decisões técnicas
 
@@ -30,13 +30,13 @@ Desenvolvedor júnior com foco em inteligência artificial aplicada, em Campina 
 
 ## Experiência
 
-**Desenvolvedor júnior, HarmonizaPro** (2026). Trabalhei no HarmonizaChat, sistema de atendimento para clínicas, e na plataforma interna de tickets:
+**Desenvolvedor júnior, HarmonizaPro** (2026, presencial e remoto)
 
-- telas de automações, login, tickets e modo somente leitura para observadores;
-- integrações com Meta (WhatsApp), Typeform e ClickUp;
-- correções em produção, com testes automatizados, pull requests e validação de QA.
+- **HarmonizaChat**, atendimento para clínicas pelo WhatsApp: automações com IA, como follow-up e lembretes com o contexto da conversa, telas de automações e integrações com Meta, Typeform e ClickUp.
+- **Harmoniza Club**, área de membros: cursos com progresso por aula, feed, grupos com chat e edição pelo administrador. Feito com Next.js, Supabase e Three.js.
+- **HPX**, plataforma interna: a parte de tickets, com apresentação para a reunião diária do time.
 
-TypeScript, React, Supabase (PostgreSQL), Git e GitHub.
+TypeScript, React, Supabase (PostgreSQL), Git e GitHub, com testes automatizados, pull requests e validação de QA.
 
 ## Contato
 
