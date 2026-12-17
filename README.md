@@ -1,43 +1,116 @@
-# Heitor do Nascimento Diniz
+<img src="img/banner.svg" alt="Heitor Diniz, desenvolvedor júnior. IA aplicada a negócios. Campina Grande, PB" width="100%">
 
-Desenvolvedor júnior com foco em inteligência artificial aplicada, em Campina Grande, PB. Faço aplicações web e desktop com TypeScript, JavaScript, React e Cloudflare Workers. Curso Ciência da Computação na Estácio e começo o segundo período em janeiro de 2027.
+<p align="center">
+<a href="https://www.linkedin.com/in/heitor-do-nascimento-diniz-8206b9148/"><img src="https://img.shields.io/badge/Falar%20comigo%20no%20LinkedIn-0A66C2?style=for-the-badge" alt="Falar comigo no LinkedIn"></a>
+</p>
+
+Já fiz um software que projetou a parede de uma festa no ritmo do DJ, automações com IA para clínicas e uma ferramenta que confere crédito de imposto.
+
+Curso Ciência da Computação na Estácio e começo o segundo período em janeiro de 2027. **Busco vaga de desenvolvedor júnior ou estágio**, remota ou em Campina Grande.
+
+## Projetos em destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/heitorndiniz/hdlux"><img src="img/hdlux.webp" alt="Tela do HDLux" width="100%"></a>
+<h3><a href="https://github.com/heitorndiniz/hdlux">HDLux</a></h3>
+<p>Projeção mapeada que segue o BPM da música, com cenas geradas por IA. Usado em uma festa em dezembro de 2026. Produto de código fechado.</p>
+<p><sub>Electron · JavaScript · Ableton Link · MIDI · API da Claude</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/heitorndiniz/crivo"><img src="img/crivo.webp" alt="Tela do Crivo" width="100%"></a>
+<h3><a href="https://github.com/heitorndiniz/crivo">Crivo</a></h3>
+<p>Confere, fornecedor por fornecedor, quem dá direito a crédito de IBS/CBS. Protótipo com 70 testes automatizados.</p>
+<p><sub>Next.js · TypeScript · Vitest</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/heitorndiniz/KEEPALIVE"><img src="img/keepalive.webp" alt="Tela do KEEPALIVE" width="100%"></a>
+<h3><a href="https://github.com/heitorndiniz/KEEPALIVE">KEEPALIVE</a></h3>
+<p>Os visitantes mantêm um sinal vivo juntos, em tempo real. O número de ouvintes é sempre o real.</p>
+<p><sub>React · WebSocket · Durable Objects</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/heitorndiniz/KNOCK"><img src="img/knock.webp" alt="Tela do KNOCK" width="100%"></a>
+<h3><a href="https://github.com/heitorndiniz/KNOCK">KNOCK</a></h3>
+<p>Contador global de batidas na madeira, com limite por lote e por IP.</p>
+<p><sub>React · TypeScript · Workers KV</sub></p>
+</td>
+</tr>
+</table>
+
+**Também fiz, com código privado:**
+
+- **Clurn:** app de desktop que recupera saldo esquecido em carteiras Solana. Simula cada transação e só age depois da confirmação.
+- **Ovomania BR:** jogo de Roblox com coleção, trocas, eventos e ranking global.
 
 ## Como trabalho com IA
 
-- **No desenvolvimento:** uso o Claude Code todos os dias, com instruções por projeto, revisão do código e sessões em paralelo em branches separadas.
-- **Na conferência:** código gerado só vale depois de testado. Desligo cada regra nova e confiro se algum teste falha.
-- **No produto:** o HDLux gera cenas a partir de um texto, pela API da Claude, com cota por conta. Se a IA falha, a cota volta para o usuário.
+```mermaid
+flowchart LR
+    A[Entender o problema] --> B[Dar contexto e regras à IA]
+    B --> C[Gerar e revisar o código]
+    C --> D[Testar]
+    D --> E{Desligar a regra:<br>algum teste falha?}
+    E -- Não --> F[Falta teste]
+    F --> D
+    E -- Sim --> G[Entregar e medir]
+```
+
+Uso o Claude Code todos os dias, e o código gerado só vale depois de testado. No HDLux, a IA também faz parte do produto: cada conta tem uma cota e, se a geração falha, a cota volta para o usuário.
 
 **Estudando agora:** engenharia de prompt, engenharia de IA e uso de IA no comércio e em pequenas e médias empresas.
 
-## Projetos
-
-| Projeto | O que é | Tecnologias |
-|---|---|---|
-| [**HDLux**](https://github.com/heitorndiniz/hdlux) | Produto de código fechado: app de Windows para projeção mapeada no BPM da música. Usado em uma festa em dezembro de 2026 | Electron, JavaScript, Ableton Link, MIDI, Cloudflare Workers |
-| **Clurn** (código privado) | App de desktop que recupera saldo esquecido em carteiras Solana. Simula cada transação e só age depois da confirmação | TypeScript, Node.js, Electron, Solana |
-| [**Crivo**](https://github.com/heitorndiniz/crivo) | Protótipo que confere crédito de IBS/CBS por fornecedor. 70 testes automatizados | Next.js, TypeScript, Vitest |
-| [**KEEPALIVE**](https://github.com/heitorndiniz/KEEPALIVE) | Site em que todos os visitantes conectados atuam juntos em tempo real | React, TypeScript, WebSocket, Durable Objects |
-| [**KNOCK**](https://github.com/heitorndiniz/KNOCK) | Contador global de cliques com limite por lote e por IP | React, TypeScript, Workers KV, Vitest |
-| **Ovomania BR** (código privado) | Jogo de Roblox com coleção, trocas, eventos e ranking global | Luau |
-
-## Decisões técnicas
-
-- **Clurn:** cada transação é simulada antes do envio. Se o resultado for diferente do plano, o app para e mostra o motivo.
-- **Crivo:** dado ausente ou consulta com falha vira "pendente", nunca "aprovado". Errar aqui custaria imposto.
-- **KEEPALIVE:** um único Durable Object conta as conexões reais e remove as que param de responder.
-- **KNOCK:** o contador usa Workers KV, mais simples, e aceita perder alguns cliques simultâneos. Se a contagem precisar ser exata, o caminho é um Durable Object.
-
 ## Experiência
 
-**Desenvolvedor júnior, HarmonizaPro** (2026, presencial e remoto)
+### Desenvolvedor júnior, HarmonizaPro
+*2026 · presencial e remoto*
 
-- **HarmonizaChat**, atendimento para clínicas pelo WhatsApp: automações com IA, como follow-up e lembretes com o contexto da conversa, telas de automações e integrações com Meta, Typeform e ClickUp.
-- **Harmoniza Club**, área de membros: cursos com progresso por aula, feed, grupos com chat e edição pelo administrador. Feito com Next.js, Supabase e Three.js.
-- **HPX**, plataforma interna: a parte de tickets, com apresentação para a reunião diária do time.
+| Produto | O que fiz |
+|---|---|
+| **HarmonizaChat**<br>atendimento para clínicas pelo WhatsApp | Automações com IA, como follow-up e lembretes com o contexto da conversa. Telas de automações e integrações com Meta, Typeform e ClickUp |
+| **Harmoniza Club**<br>área de membros | Cursos com progresso por aula, feed, grupos com chat e edição pelo administrador |
+| **HPX**<br>plataforma interna | A parte de tickets, com apresentação para a reunião diária do time |
 
-TypeScript, React, Supabase (PostgreSQL), Git e GitHub, com testes automatizados, pull requests e validação de QA.
+<details>
+<summary><b>Decisões técnicas que tomei, e por quê</b></summary>
+<br>
 
-## Contato
+| Projeto | Decisão | Motivo |
+|---|---|---|
+| **Clurn** | Simular cada transação antes do envio e parar se o resultado mudar | Uma transação na blockchain não tem volta |
+| **Crivo** | Dado ausente vira "pendente", nunca "aprovado" | Um erro aqui custaria imposto |
+| **KEEPALIVE** | Um único Durable Object conta as conexões | Todos precisam ver o mesmo número |
+| **KNOCK** | Workers KV, mesmo podendo perder cliques simultâneos | É mais simples, e a contagem não precisa ser exata |
 
-[LinkedIn](https://www.linkedin.com/in/heitor-do-nascimento-diniz-8206b9148/)
+</details>
+
+## Tecnologias
+
+**Linguagens**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Luau](https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=luau&logoColor=white)
+
+**Web e desktop**<br>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next%2Ejs-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node%2Ejs-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three%2Ejs-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+
+**Dados e nuvem**<br>
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+
+**IA e qualidade**<br>
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
