@@ -14,7 +14,7 @@ Desenvolvedor júnior com foco em inteligência artificial aplicada, em Campina 
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [**HDLux**](https://github.com/heitorndiniz/hdlux) | App de Windows para projeção mapeada no BPM da música. Usado em uma festa em dezembro de 2026 | Electron, JavaScript, Ableton Link, MIDI, Cloudflare Workers |
+| [**HDLux**](https://github.com/heitorndiniz/hdlux) | Produto de código fechado: app de Windows para projeção mapeada no BPM da música. Usado em uma festa em dezembro de 2026 | Electron, JavaScript, Ableton Link, MIDI, Cloudflare Workers |
 | **Clurn** (código privado) | App de desktop que recupera saldo esquecido em carteiras Solana. Simula cada transação e só age depois da confirmação | TypeScript, Node.js, Electron, Solana |
 | [**Crivo**](https://github.com/heitorndiniz/crivo) | Protótipo que confere crédito de IBS/CBS por fornecedor. 70 testes automatizados | Next.js, TypeScript, Vitest |
 | [**KEEPALIVE**](https://github.com/heitorndiniz/KEEPALIVE) | Site em que todos os visitantes conectados atuam juntos em tempo real | React, TypeScript, WebSocket, Durable Objects |
