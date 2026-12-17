@@ -4,7 +4,7 @@
 <a href="https://www.linkedin.com/in/heitor-do-nascimento-diniz-8206b9148/"><img src="https://img.shields.io/badge/Falar%20comigo%20no%20LinkedIn-0A66C2?style=for-the-badge" alt="Falar comigo no LinkedIn"></a>
 </p>
 
-Já fiz um software que projetou a parede de uma festa no ritmo do DJ, automações com IA para clínicas e uma ferramenta que confere crédito de imposto.
+Já fiz um app que iluminou a parede de uma festa no ritmo do DJ, automações com IA para clínicas e uma ferramenta que confere crédito de imposto.
 
 Curso Ciência da Computação na Estácio e começo o segundo período em janeiro de 2027. **Busco vaga de desenvolvedor júnior ou estágio**, remota ou em Campina Grande.
 
@@ -48,16 +48,7 @@ Curso Ciência da Computação na Estácio e começo o segundo período em janei
 
 ## Como trabalho com IA
 
-```mermaid
-flowchart LR
-    A[Entender o problema] --> B[Dar contexto e regras à IA]
-    B --> C[Gerar e revisar o código]
-    C --> D[Testar]
-    D --> E{Desligar a regra:<br>algum teste falha?}
-    E -- Não --> F[Falta teste]
-    F --> D
-    E -- Sim --> G[Entregar e medir]
-```
+<img src="img/processo.svg" alt="Entender o problema, dar contexto e regras à IA, revisar o código gerado, testar e desligar a regra, entregar e medir" width="100%">
 
 Uso o Claude Code todos os dias, e o código gerado só vale depois de testado. No HDLux, a IA também faz parte do produto: cada conta tem uma cota e, se a geração falha, a cota volta para o usuário.
 
