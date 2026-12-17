@@ -1,24 +1,30 @@
 # Heitor do Nascimento Diniz
 
-Estudante de Ciência da Computação na Estácio, em Campina Grande - PB. Desenvolvedor em início de carreira, com foco em aplicações web.
+Desenvolvedor júnior em Campina Grande, PB. Faço aplicações web e desktop com TypeScript, JavaScript, React e Cloudflare Workers. Curso Ciência da Computação na Estácio (conclusão prevista para 2030).
 
----
+Trabalho em par com o Claude Code e confiro o resultado com testes, simulação e uso real.
 
-### Ferramentas que uso
+## Projetos
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [**HDLux**](https://github.com/heitorndiniz/hdlux) | App de Windows para projeção mapeada no BPM da música. Usado em uma festa em dezembro de 2026 | Electron, JavaScript, Ableton Link, MIDI, Cloudflare Workers |
+| **Clurn** (código privado) | App de desktop que recupera saldo esquecido em carteiras Solana. Simula cada transação e só age depois da confirmação | TypeScript, Node.js, Electron, Solana |
+| [**Crivo**](https://github.com/heitorndiniz/crivo) | Protótipo que confere crédito de IBS/CBS por fornecedor. 70 testes automatizados | Next.js, TypeScript, Vitest |
+| [**KEEPALIVE**](https://github.com/heitorndiniz/KEEPALIVE) | Site em que todos os visitantes conectados atuam juntos em tempo real | React, TypeScript, WebSocket, Durable Objects |
+| [**KNOCK**](https://github.com/heitorndiniz/KNOCK) | Contador global de cliques com limite por lote e por IP | React, TypeScript, Workers KV, Vitest |
+| **Ovomania BR** (código privado) | Jogo de Roblox feito em equipe, com coleção, trocas e ranking global | Luau |
 
-### Aprendendo
+## Experiência
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Desenvolvedor júnior, HarmonizaPro** (2026). Trabalhei no HarmonizaChat, sistema de atendimento para clínicas, e na plataforma interna de tickets:
 
----
+- telas de automações, login, tickets e modo somente leitura para observadores;
+- integrações com Meta (WhatsApp), Typeform e ClickUp;
+- correções em produção, com testes automatizados, pull requests e validação de QA.
 
-### Contato
+TypeScript, React, Supabase (PostgreSQL), Git e GitHub.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-do-nascimento-diniz-8206b9148/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heitorndiniz@gmail.com)
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/heitor-do-nascimento-diniz-8206b9148/)
